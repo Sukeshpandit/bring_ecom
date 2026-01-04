@@ -1,0 +1,90 @@
+body{
+    background:#999b84;
+}
+.text-container .wrapper{
+    max-width: 1200px;
+    padding: 0 10px;
+    margin: 0 auto; 
+    width 100%;
+}
+.banner-section{
+    font-family: "old standard TT" , serif;
+    color:black;
+    font-size:18px;
+    padding: 5px;
+}
+.section-1{
+    font-family: "old standard TT" , serif;
+    color:black;
+    font-size:18px;
+    padding: 5px;
+}
+.section-2{
+    font-family: "old standard TT" , serif;
+    color:black;
+    font-size:18px;
+    padding: 5px;
+}
+.section-3{
+    font-family: "old standard TT" , serif;
+    color:black;
+    font-size:18px;
+    padding: 5px;
+}
+.section-4{
+    font-family: "old standard TT" , serif;
+    color:black;
+    font-size:18px;
+    padding: 5px;
+}
+.section-5{
+    font-family: "old standard TT" , serif;
+    color:black;
+    font-size:18px;
+    padding: 5px;
+}
+.section-6{
+    font-family: "old standard TT" , serif;
+    color:black;
+    font-size:18px;
+    padding: 5px;
+}
+.section-7{
+    font-family: "old standard TT" , serif;
+    color:black;
+    font-size:18px;
+    padding: 5px;
+}
+.section-8
+    font-family: "old standard TT" , serif;
+color:black;
+    font-size:18px;
+    padding: 5px;
+}
+
+.section-9{
+    font-family: "old standard TT" , serif;
+    color:black;
+    font-size:18px;
+    padding: 5px;
+}
+.section-10{
+    font-family: "old standard TT" , serif;
+    color:black;
+    font-size:18px;
+    padding: 5px;
+}
+
+.header{
+padding-left: 28px;
+    padding-top: 10px;
+    color:black;
+}
+
+.sub-header{
+    padding-left: 8px;
+    font-size: 20px;
+    padding:0;
+    margin 0;
+    color:black;
+}

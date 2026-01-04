@@ -1,0 +1,2 @@
+[01-Jul-2022 12:45:47 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/bringusi/public_html/admin/top.inc.php:11) in /home1/bringusi/public_html/admin/manage_categories.php on line 41
+[10-Aug-2022 06:10:15 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/bringusi/public_html/admin/top.inc.php:11) in /home1/bringusi/public_html/admin/manage_categories.php on line 41
